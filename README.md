@@ -1,6 +1,6 @@
 # 2020 年春 · 物理与数学题解总集
 
-**[在线阅读](https://ntczyz.github.io/physics-math-notes-2020/)**　·　[雾中下落的水滴](https://ntczyz.github.io/physics-math-notes-2020/#r058)　·　[旋转圆环的电势](https://ntczyz.github.io/physics-math-notes-2020/#r312)　·　[p 级数收敛](https://ntczyz.github.io/physics-math-notes-2020/#r352)
+**[直接阅读全部题解](read/README.md)**　·　[雾中下落的水滴](read/0317a.md#r058)　·　[旋转圆环的电势](read/0428.md#r312)　·　[p 级数收敛](read/0512.md#r352)
 
 张晋熙于 2020 年 3 月 1 日至 5 月 20 日在 QQ 空间发布的题解与配图。全册按日期整理，共 54 个日期、61 组、401 张配图，另附 16 张题单。手稿保留原貌，订正和补充写在对应的核对项中。
 
@@ -8,8 +8,9 @@
 
 | 文件 | 使用方法 |
 | --- | --- |
-| [在线题解](https://ntczyz.github.io/physics-math-notes-2020/) | 每个分问都配有题目、题解和原稿，另有题单的可查看对应题页。点击图片可放大，点击图号可换图。勾选「先做题」可先隐藏答案和配图。 |
-| [离线 HTML](https://ntczyz.github.io/physics-math-notes-2020/offline.html) | 在在线版点击「离线版」，保存后用浏览器打开。公式、字体和图片均已内嵌，可离线检索。 |
+| [GitHub 阅读目录](read/README.md) | 直接在仓库里按日期、题号阅读各组手稿、题目和题解。 |
+| [GitHub Pages 检索版](https://ntczyz.github.io/physics-math-notes-2020/) | 每个分问都配有题目、题解和原稿，另有题单的可查看对应题页。点击图片可放大，点击图号可换图。勾选「先做题」可先隐藏答案和配图。 |
+| [离线 HTML](offline.html) | 在文件页选择 **Download raw file**，保存后用浏览器打开。公式、字体和图片均已内嵌，可离线检索。 |
 | [总 PDF](2020春_物理与数学题解总集.pdf) | 下载后用 PDF 阅读器打开。点击图号可看原稿，点击图片可返回相关记录。 |
 
 PDF 第 2 页列出教材补核结果，第 3 页按日期索引，第 4 页按教材题号索引。第 5 至 67 页为逐题校订与复核说明，第 68 至 276 页为原稿和题单。

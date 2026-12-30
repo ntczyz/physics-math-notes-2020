@@ -3,6 +3,11 @@ name: 发布题解
 on:
   push:
     branches: [main]
+    paths:
+      - 'index.html'
+      - 'offline.html'
+      - 'images/**'
+      - '*.pdf'
   workflow_dispatch:
 
 permissions:
